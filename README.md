@@ -20,26 +20,45 @@ Aplikasi berbasis Command Line Interface (CLI) untuk mengelola data mahasiswa me
 
 ## Instalasi dan konfigurasi
 
-1. Clone Repository
-   download project dari GitHub :
-   'git clone https://github.com/shinchan443/crud_xor.git'
+## Instalasi dan konfigurasi
 
-masuk ke direktori project :
-'cd crud_xor'
+1. **Clone Repository**
+   Download project dari GitHub:
 
-2. Instal dependency
-   'npm install'
+   ```bash
+   git clone https://github.com/shinchan443/crud_xor.git
+   ```
 
-3. Membuat database
-   buat database PostgreSQL
-   'CREATE DATABASE db_crud_xor;'
+   Masuk ke direktori project:
 
-4. Restore database
-   import database dump yang tersedia di direktori database/ :
-   'psql -U postgres -d db_crud_xor -f database/db_crud_xor.sql'
+   ```bash
+   cd crud_xor
+   ```
 
-5. Jalankan Aplikasi
-   'npm start'
+2. **Instal dependency**
+
+   ```bash
+   npm install
+   ```
+
+3. **Membuat database**
+   Buat database PostgreSQL:
+
+   ```sql
+   CREATE DATABASE db_crud_xor;
+   ```
+
+4. **Restore database**
+   Import database dump yang tersedia di direktori `database/`:
+
+   ```bash
+   psql -U postgres -d db_crud_xor -f database/db_crud_xor.sql
+   ```
+
+5. **Jalankan Aplikasi**
+   ```bash
+   npm start
+   ```
 
 ## Alur enkripsi
 
